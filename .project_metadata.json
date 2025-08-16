@@ -1,0 +1,15 @@
+{
+  "files": [
+    "src/main.py",
+    "config.json",
+    "birthdays.json",
+    "requirements.txt",
+    "README.md"
+  ],
+  "entry_point": "src/main.py",
+  "dependencies": [
+    "requirements.txt"
+  ],
+  "created_at": "2025-08-16T22:17:51.885919",
+  "updated_at": "2025-08-16T22:17:51.885928"
+}

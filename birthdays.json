@@ -1,0 +1,12 @@
+[
+  {
+    "name": "John Doe",
+    "date": "10-25",
+    "email": "john.doe@example.com"
+  },
+  {
+    "name": "Jane Smith",
+    "date": "12-01",
+    "email": "jane.smith@example.com"
+  }
+]
